@@ -1,4 +1,12 @@
-# A list of frequently asked questions
+# Frequently Asked Questions
+
+<details><summary>Where does EnhancedDiscord get installed?</summary>
+<p>
+
+It installs in the `EnhancedDiscord` folder where you run the executable. You should make sure that you run it from a location you want to use, and avoid launching it from the Downloads bar on Chrome, Windows searches, etc. Just finding and running it from the folder will help avoid issues.
+
+</p>
+</details>
 
 <details><summary>I have installation issues</summary>
 <p>
@@ -11,15 +19,9 @@ Please see [the troubleshooting wiki page](./troubleshooting).
 <details><summary>How do I uninstall EnhancedDiscord?</summary>
 <p>
 
-Run the executable where you installed EnhancedDiscord and click uninstall. You can choose whether or not you want to keep the folder with your settings. 
+Run the executable where you installed EnhancedDiscord and click uninstall. You can choose whether or not you want to keep the folder with your settings.
 
-</p>
-</details>
-
-<details><summary>Where does EnhancedDiscord get installed?</summary>
-<p>
-
-It installs where you run the executable! You should always move it out of your `Downloads` folder and put it somewhere else (eg; Desktop, HDD, Documents etc.) to prevent permission issues.
+If you don't know where your current installation is, go to **User Settings** > EnhancedDiscord > **Plugins** and click the `Open Plugins Directory` button. The folder containing that plugins folder is where ED is installed.
 
 </p>
 </details>
@@ -35,19 +37,16 @@ Please see [the plugin list wiki page](./plugins).
 <details><summary>How do I load BD plugins?</summary>
 <p>
 
-Use the regular installer, it's integrated into the default installer now. After that you can just import BD plugins by dropping them inside your ``plugins`` folder. They **HAVE** to be named as such: ``BDplugin.plugin.js``. If you do not use the ``.plugin.js`` extension they will **NOT** work. 
-**THIS LAST STEP IS THE MOST IMPORTANT, MAKE SURE TO GO TO YOUR ``USER SETTINGS`` > ``SETTINGS`` AND ENABLE ``BD PLUGINS``. THIS IS DISABLED BY DEFAULT.**
-
-**If you want to use Zerebos his plugins you'll need the following file and place it in your `plugins` folder:
-[rauenzi/BDPluginLibrary](https://betterdiscord.net/ghdl?url=https://raw.githubusercontent.com/rauenzi/BDPluginLibrary/master/release/0PluginLibrary.plugin.js)**
+ED includes support for BD plugins, though it's disabled by default. You can enable it in **User Settings** > EnhancedDiscord > **Settings**.
+After that you can just import BD plugins by dropping them inside your ``plugins`` folder. Note that they **must** be named ending with `.plugin.js`, otherwise they will attempt to load as ED plugins and not work.
 
 </p>
 </details>
 
-<details><summary>How do I switch themes?</summary>
+<details><summary>How do I edit my theme or switch themes?</summary>
 <p>
 
-Go to the folder where you installed ED, then inside of the plugins folder you'll see a file called `style.css`. You can change your theme here.
+Go to the folder where you installed ED, then inside of the plugins folder you'll see a file called `style.css`. You can edit your theme here. If you want to change your theme you can either replace the contents of `style.css` with something else or use a different theme file altogether. To change your theme file, go to **User Settings** > EnhancedDiscord > **Settings** and edit the path in the CSS Loader section.
 
 </p>
 </details>
@@ -55,15 +54,7 @@ Go to the folder where you installed ED, then inside of the plugins folder you'l
 <details><summary>Is there EnhancedDiscord for mobile? If not, can you create it?</summary>
 <p>
 
-**No**. It's really not possible because the mobile apps are built completely differently than the desktop/web versions. The best we could do is change the colors on the Android version, but at the moment, that looks like much more trouble than it's worth.
-
-</p>
-</details>
-
-<details><summary>I'm missing the Experiments tab</summary>
-<p>
-
-The `experiments` plugin has been removed from core and can be found here: **[joe27g/EnhancedDiscord-Plugins/experiments](https://github.com/joe27g/EnhancedDiscord-Plugins/blob/master/experiments.md)**
+**No**. It's possible but would be very difficult because the mobile apps are built completely differently than the desktop/web versions. The best we could do is change the colors on the Android version, but it seems like more trouble than it's worth.
 
 </p>
 </details>
@@ -71,7 +62,7 @@ The `experiments` plugin has been removed from core and can be found here: **[jo
 <details><summary>Discord won't launch anymore because of an error from EnhancedDiscord.</summary>
 <p>
 
-See the > **[advanced installation guide](./Installation#installing-the-hard-way)** < and either follow it to get EnhancedDiscord working, or replace the contents of `index.js` with `module.exports = require('./core.asar');` to completely remove it.
+See the > **[advanced installation guide](./Installation#installing-the-hard-way)** < and either follow it to get EnhancedDiscord working, or do the reverse of the guide (replace the contents of `index.js` with `module.exports = require('./core.asar');`) to completely remove it.
 
 </p>
 </details>
