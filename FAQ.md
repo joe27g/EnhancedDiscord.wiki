@@ -26,6 +26,14 @@ If you don't know where your current installation is, go to **User Settings** > 
 </p>
 </details>
 
+<details><summary>Discord won't launch anymore because of a Javascript error or installer issue.</summary>
+<p>
+
+See the **[advanced installation guide](./Installation#installing-the-hard-way)**. This will show you how to manually install ED; if you want to remove it, change the contents of `index.js` to `module.exports = require('./core.asar');`) instead of what's specified on that page.
+
+</p>
+</details>
+
 <details><summary>Where can I get more plugins?</summary>
 <p>
 
@@ -55,14 +63,6 @@ Go to the folder where you installed ED, then inside of the plugins folder you'l
 <p>
 
 **No**. It's possible but would be very difficult because the mobile apps are built completely differently than the desktop/web versions. The best we could do is change the colors on the Android version, but it seems like more trouble than it's worth.
-
-</p>
-</details>
-
-<details><summary>Discord won't launch anymore because of an error from EnhancedDiscord.</summary>
-<p>
-
-See the > **[advanced installation guide](./Installation#installing-the-hard-way)** < and either follow it to get EnhancedDiscord working, or do the reverse of the guide (replace the contents of `index.js` with `module.exports = require('./core.asar');`) to completely remove it.
 
 </p>
 </details>
